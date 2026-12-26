@@ -4,6 +4,8 @@ An iPhone calendar that pairs Gregorian dates with the Vietnamese lunar calendar
 
 **SwiftUI · iOS 16+ · Google Sign-In**
 
+<img src="docs/preview.png" width="300" alt="Vietnamese lunar and Gregorian dates on the iPhone simulator">
+
 ## How dates and events fit together
 
 [CalendarData.swift](Calendar/CalendarData.swift) contains the lunar date calculations and Vietnamese holiday rules. [GoogleCalendarService.swift](Calendar/GoogleCalendarService.swift) handles the separate Google Calendar integration.
